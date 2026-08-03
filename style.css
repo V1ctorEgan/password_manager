@@ -1,0 +1,93 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Arial, sans-serif; }
+
+body {
+  background: #1e1e2f;
+  color: #eee;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 16px;
+}
+
+.hidden { display: none !important; }
+
+.screen { width: 100%; max-width: 500px; }
+
+.card {
+  background: #2a2a3d;
+  padding: 32px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.card h1 { margin-bottom: 12px; }
+.card p { color: #aaa; margin-bottom: 20px; font-size: 14px; }
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #444;
+  border-radius: 6px;
+  background: #1e1e2f;
+  color: #fff;
+}
+
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #6c5ce7;
+  color: #fff;
+  cursor: pointer;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+button:hover { background: #5847d1; }
+
+.error { color: #ff6b6b; margin-top: 8px; min-height: 18px; }
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#lockBtn { background: #444; }
+
+.add-form {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 16px;
+  background: #2a2a3d;
+  padding: 16px;
+  border-radius: 10px;
+}
+
+#entryList { list-style: none; display: grid; gap: 10px; }
+
+#entryList li {
+  background: #2a2a3d;
+  padding: 14px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.entry-info { flex: 1; overflow: hidden; }
+.entry-info strong { display: block; }
+.entry-info span { color: #aaa; font-size: 13px; }
+
+.entry-actions button {
+  font-size: 12px;
+  padding: 6px 10px;
+  margin-left: 4px;
+  background: #444;
+}
+
+.entry-actions button.delete { background: #b23b3b; }

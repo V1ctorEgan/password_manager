@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Password Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- LOCK SCREEN -->
+  <div id="lockScreen" class="screen">
+    <div class="card">
+      <h1>🔒 Password Manager</h1>
+      <p id="lockSubtitle">Enter a master password to unlock or create your vault</p>
+      <input type="password" id="masterPasswordInput" placeholder="Master password" />
+      <button id="unlockBtn">Unlock Vault</button>
+      <p id="lockError" class="error"></p>
+    </div>
+  </div>
+
+  <!-- MAIN APP -->
+  <div id="appScreen" class="screen hidden">
+    <header>
+      <h1>🔐 My Vault</h1>
+      <button id="lockBtn">Lock</button>
+    </header>
+
+    <section class="add-form">
+      <input type="text" id="siteInput" placeholder="Website (e.g. github.com)">
+      <input type="text" id="userInput" placeholder="Username / Email">
+      <input type="password" id="passInput" placeholder="Password">
+      <button id="genBtn" type="button">Generate</button>
+      <button id="addBtn">Add Entry</button>
+    </section>
+
+    <input type="text" id="searchInput" placeholder="Search saved entries...">
+
+    <ul id="entryList"></ul>
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
